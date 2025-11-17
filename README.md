@@ -60,10 +60,15 @@ Long-term contracts reduced churn probability significantly.
 📦 churn-analysis-project
 
 │   ├── raw_data.csv
+
 │   ├── churn_analysis_EDA.ipynb
+
 │   ├── churn_dashboard.xlsx
+
 │   ├── churn_dashboard.pbix
+
 │   ├── visuals_screenshots.png
+
 ├── README.md
 
 
